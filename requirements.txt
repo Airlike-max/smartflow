@@ -1,0 +1,33 @@
+# ბიბლიოთეკების სია
+# --- Backend ---
+fastapi
+uvicorn[standard]
+python-multipart  # ფაილების ატვირთვისთვის საჭირო
+pydantic
+sqlalchemy
+passlib[bcrypt]  # პაროლების ჰეშირებისათვის
+python-jose[cryptography]  # JWT Token შექმნა/გადამოწმება
+bcrypt
+
+# --- AI / Logic ---
+openai  # თუ იყენებ OpenAI-ს API-ს
+httpx   # ასინქრონული მოთხოვნების გაგზავნა სხვა API-ებზე
+
+# --- Frontend ---
+streamlit
+
+# --- Testing ---
+pytest
+httpx  # pytest-ისთვისაც გამოსადეგია
+
+# --- Dotenv ---
+python-dotenv  # .env ფაილიდან კონფიგურაციის წასაკითხად
+
+# --- Optional (მონაცემთა ბაზისთვის თუ დაგჭირდება) ---
+asyncpg  # PostgreSQL-სთვის
+databases  # ასინქრონული SQLAlchemy მხარდაჭერისთვის
+
+# --- Optional: CORS მხარდაჭერა ---
+fastapi[all]
+python-dotenv
+
